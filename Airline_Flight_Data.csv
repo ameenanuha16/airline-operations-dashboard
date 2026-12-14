@@ -1,0 +1,21 @@
+FlightID,Airline,Origin,Destination,DelayMinutes,FlightStatus,Passengers
+FL001,Emirates,Dubai,London,0,On Time,240
+FL002,Qatar Airways,Doha,London,25,Delayed,210
+FL003,Etihad,Abu Dhabi,Paris,15,On Time,195
+FL004,Emirates,Dubai,Mumbai,45,Delayed,230
+FL005,Qatar Airways,Doha,Delhi,0,On Time,205
+FL006,Etihad,Abu Dhabi,London,60,Delayed,220
+FL007,Emirates,Dubai,Paris,0,On Time,250
+FL008,Qatar Airways,Doha,Mumbai,35,Delayed,200
+FL009,Etihad,Abu Dhabi,Delhi,0,On Time,190
+FL010,Emirates,Dubai,Delhi,20,Delayed,235
+FL011,Qatar Airways,Doha,Paris,0,On Time,215
+FL012,Etihad,Abu Dhabi,Mumbai,90,Delayed,180
+FL013,Emirates,Dubai,London,0,On Time,245
+FL014,Qatar Airways,Doha,Delhi,50,Delayed,225
+FL015,Etihad,Abu Dhabi,Paris,0,On Time,200
+FL016,Emirates,Dubai,Mumbai,30,Delayed,215
+FL017,Qatar Airways,Doha,London,0,On Time,230
+FL018,Etihad,Abu Dhabi,Delhi,40,Delayed,185
+FL019,Emirates,Dubai,Paris,0,On Time,255
+FL020,Qatar Airways,Doha,Mumbai,0,Cancelled,0
